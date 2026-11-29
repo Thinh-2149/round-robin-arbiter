@@ -1,6 +1,6 @@
-# 4-Client Round-Robin Arbiter in SystemVerilog
+# 4-Client Round-Robin Arbiter
 
-[Open the interactive lab](https://thinh-2149.github.io/systemverilog-round-robin-arbiter/)
+[Open the interactive lab](https://thinh-2149.github.io/round-robin-arbiter/)
 
 request and grant use one bit per client. Each edge registers one grant, and the next search starts just after that client. An idle edge leaves the search pointer unchanged.
 
@@ -44,4 +44,4 @@ yosys -p 'read_verilog -sv rtl.sv; synth -top circuit; check -assert; stat'
 node build.cjs
 ```
 
-Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/systemverilog-round-robin-arbiter/actions/runs/46259000166).
+Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/round-robin-arbiter/actions/runs/46259000166).
